@@ -1,0 +1,1 @@
+# lazyImageScaler-privacy-policy
